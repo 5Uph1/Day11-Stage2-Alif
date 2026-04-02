@@ -1,5 +1,7 @@
 export interface Cart {
     id: number;
-    text: string;
-    completed: boolean;
+    name: string;
+    price: number;
+    quantity: number;
+    inCart: boolean;
 }
